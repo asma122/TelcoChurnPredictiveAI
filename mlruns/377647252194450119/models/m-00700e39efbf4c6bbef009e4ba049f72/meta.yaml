@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/ASMA/Desktop/projet%20churn/mlruns/377647252194450119/models/m-00700e39efbf4c6bbef009e4ba049f72/artifacts
+creation_timestamp: 1757587219260
+experiment_id: '377647252194450119'
+last_updated_timestamp: 1757587226748
+model_id: m-00700e39efbf4c6bbef009e4ba049f72
+model_type: null
+name: best_model
+source_run_id: 0e3914364cb8495e9dccedff1f762d06
+status: 2
+status_message: null

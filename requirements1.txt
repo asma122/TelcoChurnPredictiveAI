@@ -1,0 +1,5 @@
+# MLOps / API / Monitoring
+mlflow==3.3.2        # Suivi des expériences et modèles
+fastapi==0.116.1     # API pour exposer ton modèle
+uvicorn==0.35.0      # Serveur ASGI pour FastAPI
+evidently==0.6.4    # Monitoring des données et des modèles adopter au version python 3.11

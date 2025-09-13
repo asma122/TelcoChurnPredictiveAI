@@ -1,0 +1,3331 @@
+2025-09-05 23:21:52 [INFO] Question: Quels sont les 3 principaux facteurs de churn ?
+2025-09-05 23:21:52 [INFO] Running PandasAI with openai LLM...
+2025-09-05 23:21:52 [INFO] Prompt ID: 99daaedd-e94b-4585-8890-ab758b739f67
+2025-09-05 23:21:52 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-09-05 23:21:52 [INFO] Executing Step 0: ValidatePipelineInput
+2025-09-05 23:21:52 [INFO] Executing Step 1: CacheLookup
+2025-09-05 23:21:52 [INFO] Executing Step 2: PromptGeneration
+2025-09-05 23:21:52 [INFO] Using prompt: dfs[0]:
+  name: null
+  description: null
+  type: pd.DataFrame
+  rows: 5000
+  columns: 18
+  schema:
+    fields:
+    - name: id_client
+      type: object
+      samples:
+      - ' 370-3450'
+      - ' 344-3131'
+      - ' 352-6068'
+    - name: nb_jours_abonne
+      type: float64
+      samples:
+      - 2.0
+      - 147.0
+      - .nan
+    - name: "dur\xE9e_appel_jour(minutes)"
+      type: float64
+      samples:
+      - 286.6
+      - 112.2
+      - 206.6
+    - name: nb_appel_jour
+      type: float64
+      samples:
+      - .nan
+      - 105.0
+      - 158.0
+    - name: cout_appel_jour
+      type: float64
+      samples:
+      - 39.17
+      - .nan
+      - 32.49
+    - name: "dur\xE9e_appel_soir\xE9e(minutes)"
+      type: float64
+      samples:
+      - 286.2
+      - 209.5
+      - 121.8
+    - name: "nb_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 169.0
+      - .nan
+      - 109.0
+    - name: "cout_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 11.63
+      - 24.85
+      - 5.47
+    - name: "dur\xE9e_appel_nuit(minutes)"
+      type: float64
+      samples:
+      - 132.4
+      - 344.3
+      - 230.2
+    - name: nb_appel_nuit
+      type: float64
+      samples:
+      - 78.0
+      - 161.0
+      - .nan
+    - name: cout_appel_nuit
+      type: float64
+      samples:
+      - 13.95
+      - 9.81
+      - 13.24
+    - name: "dur\xE9e_appel_inter(minutes)"
+      type: float64
+      samples:
+      - 7.6
+      - 18.3
+      - 2.4
+    - name: nb_appel_inter
+      type: float64
+      samples:
+      - 13.0
+      - 16.0
+      - .nan
+    - name: cout_appel_inter
+      type: float64
+      samples:
+      - 2.51
+      - 1.62
+      - 2.24
+    - name: active_msg_vocaux
+      type: object
+      samples:
+      - ' no'
+      - .nan
+      - ' yes'
+    - name: nb_msg_vocaux
+      type: int64
+      samples:
+      - 46
+      - 49
+      - 52
+    - name: nb_reclamation
+      type: float64
+      samples:
+      - 4.0
+      - 0.0
+      - .nan
+    - name: churn
+      type: object
+      samples:
+      - ' False.'
+      - .nan
+      - ' True.'
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+### QUERY
+ Quels sont les 3 principaux facteurs de churn ?
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-09-05 23:21:52 [INFO] Executing Step 3: CodeGenerator
+2025-09-05 23:21:53 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-09-05 23:21:53 [ERROR] Pipeline failed on step 3: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-*********************************************************************************************************************************************************AFoA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-09-05 23:26:21 [INFO] Question: Quels sont les 3 principaux facteurs de churn ?
+2025-09-05 23:26:22 [INFO] Running PandasAI with openai LLM...
+2025-09-05 23:26:22 [INFO] Prompt ID: d7b22d43-5b91-4764-a717-992f8db49228
+2025-09-05 23:26:22 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-09-05 23:26:22 [INFO] Executing Step 0: ValidatePipelineInput
+2025-09-05 23:26:22 [INFO] Executing Step 1: CacheLookup
+2025-09-05 23:26:22 [INFO] Executing Step 2: PromptGeneration
+2025-09-05 23:26:22 [INFO] Using prompt: dfs[0]:
+  name: null
+  description: null
+  type: pd.DataFrame
+  rows: 5000
+  columns: 18
+  schema:
+    fields:
+    - name: id_client
+      type: object
+      samples:
+      - ' 372-1493'
+      - ' 400-6999'
+      - ' 385-5688'
+    - name: nb_jours_abonne
+      type: float64
+      samples:
+      - .nan
+      - 208.0
+      - 83.0
+    - name: "dur\xE9e_appel_jour(minutes)"
+      type: float64
+      samples:
+      - 232.8
+      - 155.4
+      - 132.9
+    - name: nb_appel_jour
+      type: float64
+      samples:
+      - 121.0
+      - .nan
+      - 40.0
+    - name: cout_appel_jour
+      type: float64
+      samples:
+      - 17.19
+      - .nan
+      - 35.0
+    - name: "dur\xE9e_appel_soir\xE9e(minutes)"
+      type: float64
+      samples:
+      - 312.9
+      - 219.6
+      - 255.1
+    - name: "nb_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 46.0
+      - 143.0
+      - .nan
+    - name: "cout_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 21.46
+      - 26.24
+      - 18.01
+    - name: "dur\xE9e_appel_nuit(minutes)"
+      type: float64
+      samples:
+      - 206.2
+      - 111.5
+      - 234.2
+    - name: nb_appel_nuit
+      type: float64
+      samples:
+      - .nan
+      - 130.0
+      - 83.0
+    - name: cout_appel_nuit
+      type: float64
+      samples:
+      - 10.02
+      - 7.05
+      - 13.21
+    - name: "dur\xE9e_appel_inter(minutes)"
+      type: float64
+      samples:
+      - 4.9
+      - 12.7
+      - 6.9
+    - name: nb_appel_inter
+      type: float64
+      samples:
+      - 5.0
+      - .nan
+      - 9.0
+    - name: cout_appel_inter
+      type: float64
+      samples:
+      - 4.16
+      - 3.92
+      - 1.7
+    - name: active_msg_vocaux
+      type: object
+      samples:
+      - .nan
+      - ' yes'
+      - ' no'
+    - name: nb_msg_vocaux
+      type: int64
+      samples:
+      - 18
+      - 23
+      - 36
+    - name: nb_reclamation
+      type: float64
+      samples:
+      - 7.0
+      - .nan
+      - 6.0
+    - name: churn
+      type: object
+      samples:
+      - .nan
+      - ' False.'
+      - ' True.'
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+### QUERY
+ Quels sont les 3 principaux facteurs de churn ?
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-09-05 23:26:22 [INFO] Executing Step 3: CodeGenerator
+2025-09-05 23:26:23 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-05 23:26:23 [INFO] Retrying request to /chat/completions in 0.441995 seconds
+2025-09-05 23:26:23 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-05 23:26:23 [INFO] Retrying request to /chat/completions in 0.808330 seconds
+2025-09-05 23:26:25 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-05 23:26:25 [ERROR] Pipeline failed on step 3: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-09-05 23:28:41 [INFO] Question: Quels sont les 3 principaux facteurs de churn ?
+2025-09-05 23:28:41 [INFO] Running PandasAI with openai LLM...
+2025-09-05 23:28:41 [INFO] Prompt ID: 9772c348-d168-46f1-b54b-269acd27c086
+2025-09-05 23:28:41 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-09-05 23:28:41 [INFO] Executing Step 0: ValidatePipelineInput
+2025-09-05 23:28:41 [INFO] Executing Step 1: CacheLookup
+2025-09-05 23:28:41 [INFO] Executing Step 2: PromptGeneration
+2025-09-05 23:28:41 [INFO] Using prompt: dfs[0]:
+  name: null
+  description: null
+  type: pd.DataFrame
+  rows: 5000
+  columns: 18
+  schema:
+    fields:
+    - name: id_client
+      type: object
+      samples:
+      - ' 336-8343'
+      - ' 355-1130'
+      - ' 339-3059'
+    - name: nb_jours_abonne
+      type: float64
+      samples:
+      - .nan
+      - 113.0
+      - 128.0
+    - name: "dur\xE9e_appel_jour(minutes)"
+      type: float64
+      samples:
+      - 141.9
+      - 172.0
+      - 221.8
+    - name: nb_appel_jour
+      type: float64
+      samples:
+      - .nan
+      - 102.0
+      - 127.0
+    - name: cout_appel_jour
+      type: float64
+      samples:
+      - .nan
+      - 33.05
+      - 41.74
+    - name: "dur\xE9e_appel_soir\xE9e(minutes)"
+      type: float64
+      samples:
+      - 166.5
+      - 215.9
+      - 161.4
+    - name: "nb_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 149.0
+      - .nan
+      - 105.0
+    - name: "cout_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 18.28
+      - 13.55
+      - 18.26
+    - name: "dur\xE9e_appel_nuit(minutes)"
+      type: float64
+      samples:
+      - 280.9
+      - 140.5
+      - 122.4
+    - name: nb_appel_nuit
+      type: float64
+      samples:
+      - .nan
+      - 46.0
+      - 75.0
+    - name: cout_appel_nuit
+      type: float64
+      samples:
+      - 6.58
+      - 5.96
+      - 4.74
+    - name: "dur\xE9e_appel_inter(minutes)"
+      type: float64
+      samples:
+      - 11.6
+      - 14.0
+      - 16.4
+    - name: nb_appel_inter
+      type: float64
+      samples:
+      - .nan
+      - 19.0
+      - 18.0
+    - name: cout_appel_inter
+      type: float64
+      samples:
+      - 1.0
+      - 3.51
+      - 3.35
+    - name: active_msg_vocaux
+      type: object
+      samples:
+      - .nan
+      - ' no'
+      - ' yes'
+    - name: nb_msg_vocaux
+      type: int64
+      samples:
+      - 6
+      - 11
+      - 49
+    - name: nb_reclamation
+      type: float64
+      samples:
+      - .nan
+      - 4.0
+      - 0.0
+    - name: churn
+      type: object
+      samples:
+      - .nan
+      - ' False.'
+      - ' True.'
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+### QUERY
+ Quels sont les 3 principaux facteurs de churn ?
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-09-05 23:28:41 [INFO] Executing Step 3: CodeGenerator
+2025-09-05 23:28:42 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-05 23:28:42 [INFO] Retrying request to /chat/completions in 0.415220 seconds
+2025-09-05 23:28:43 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-05 23:28:43 [INFO] Retrying request to /chat/completions in 0.997997 seconds
+2025-09-05 23:28:45 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-05 23:28:45 [ERROR] Pipeline failed on step 3: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-09-05 23:32:55 [INFO] Question: quelles sont les facteurs churn ? 
+2025-09-05 23:32:56 [INFO] Running PandasAI with openai LLM...
+2025-09-05 23:32:56 [INFO] Prompt ID: 8f234902-151c-4803-b5b3-5a7b19f757b9
+2025-09-05 23:32:56 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-09-05 23:32:56 [INFO] Executing Step 0: ValidatePipelineInput
+2025-09-05 23:32:56 [INFO] Executing Step 1: CacheLookup
+2025-09-05 23:32:56 [INFO] Executing Step 2: PromptGeneration
+2025-09-05 23:32:56 [INFO] Using prompt: dfs[0]:
+  name: null
+  description: null
+  type: pd.DataFrame
+  rows: 5000
+  columns: 18
+  schema:
+    fields:
+    - name: id_client
+      type: object
+      samples:
+      - ' 397-4976'
+      - ' 363-3515'
+      - ' 349-2808'
+    - name: nb_jours_abonne
+      type: float64
+      samples:
+      - 31.0
+      - 77.0
+      - .nan
+    - name: "dur\xE9e_appel_jour(minutes)"
+      type: float64
+      samples:
+      - 115.0
+      - 162.5
+      - 235.7
+    - name: nb_appel_jour
+      type: float64
+      samples:
+      - 102.0
+      - .nan
+      - 98.0
+    - name: cout_appel_jour
+      type: float64
+      samples:
+      - 17.14
+      - 48.77
+      - .nan
+    - name: "dur\xE9e_appel_soir\xE9e(minutes)"
+      type: float64
+      samples:
+      - 231.5
+      - 305.5
+      - 274.1
+    - name: "nb_appel_soir\xE9e"
+      type: float64
+      samples:
+      - .nan
+      - 65.0
+      - 92.0
+    - name: "cout_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 17.66
+      - 28.16
+      - 13.86
+    - name: "dur\xE9e_appel_nuit(minutes)"
+      type: float64
+      samples:
+      - 134.0
+      - 139.7
+      - 228.8
+    - name: nb_appel_nuit
+      type: float64
+      samples:
+      - 71.0
+      - .nan
+      - 110.0
+    - name: cout_appel_nuit
+      type: float64
+      samples:
+      - 4.42
+      - 6.54
+      - 9.57
+    - name: "dur\xE9e_appel_inter(minutes)"
+      type: float64
+      samples:
+      - 14.6
+      - 12.7
+      - 9.8
+    - name: nb_appel_inter
+      type: float64
+      samples:
+      - .nan
+      - 0.0
+      - 17.0
+    - name: cout_appel_inter
+      type: float64
+      samples:
+      - 2.81
+      - 0.78
+      - 0.11
+    - name: active_msg_vocaux
+      type: object
+      samples:
+      - ' no'
+      - ' yes'
+      - .nan
+    - name: nb_msg_vocaux
+      type: int64
+      samples:
+      - 45
+      - 23
+      - 10
+    - name: nb_reclamation
+      type: float64
+      samples:
+      - 6.0
+      - .nan
+      - 7.0
+    - name: churn
+      type: object
+      samples:
+      - .nan
+      - ' True.'
+      - ' False.'
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+### QUERY
+ quelles sont les facteurs churn ? 
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-09-05 23:32:56 [INFO] Executing Step 3: CodeGenerator
+2025-09-05 23:32:57 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-09-05 23:32:57 [ERROR] Pipeline failed on step 3: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-*********************************************************************************************************************************************************AFoA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-09-05 23:37:56 [INFO] Question: quelles sont les 3 facteurs du churn ? 
+2025-09-05 23:37:57 [INFO] Running PandasAI with openai LLM...
+2025-09-05 23:37:57 [INFO] Prompt ID: afb66b4e-1ba3-4a99-b2a2-bc784f74f305
+2025-09-05 23:37:57 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-09-05 23:37:57 [INFO] Executing Step 0: ValidatePipelineInput
+2025-09-05 23:37:57 [INFO] Executing Step 1: CacheLookup
+2025-09-05 23:37:57 [INFO] Executing Step 2: PromptGeneration
+2025-09-05 23:37:57 [INFO] Using prompt: dfs[0]:
+  name: null
+  description: null
+  type: pd.DataFrame
+  rows: 5000
+  columns: 18
+  schema:
+    fields:
+    - name: id_client
+      type: object
+      samples:
+      - ' 347-1870'
+      - ' 351-7369'
+      - ' 373-8655'
+    - name: nb_jours_abonne
+      type: float64
+      samples:
+      - 19.0
+      - 22.0
+      - .nan
+    - name: "dur\xE9e_appel_jour(minutes)"
+      type: float64
+      samples:
+      - 169.9
+      - 205.3
+      - 146.3
+    - name: nb_appel_jour
+      type: float64
+      samples:
+      - 96.0
+      - .nan
+      - 160.0
+    - name: cout_appel_jour
+      type: float64
+      samples:
+      - .nan
+      - 48.99
+      - 46.44
+    - name: "dur\xE9e_appel_soir\xE9e(minutes)"
+      type: float64
+      samples:
+      - 205.6
+      - 181.4
+      - 242.9
+    - name: "nb_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 140.0
+      - .nan
+      - 61.0
+    - name: "cout_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 21.7
+      - 23.15
+      - 17.3
+    - name: "dur\xE9e_appel_nuit(minutes)"
+      type: float64
+      samples:
+      - 273.1
+      - 105.2
+      - 238.7
+    - name: nb_appel_nuit
+      type: float64
+      samples:
+      - 115.0
+      - 67.0
+      - .nan
+    - name: cout_appel_nuit
+      type: float64
+      samples:
+      - 13.75
+      - 11.53
+      - 6.86
+    - name: "dur\xE9e_appel_inter(minutes)"
+      type: float64
+      samples:
+      - 10.1
+      - 8.0
+      - 12.0
+    - name: nb_appel_inter
+      type: float64
+      samples:
+      - .nan
+      - 18.0
+      - 8.0
+    - name: cout_appel_inter
+      type: float64
+      samples:
+      - 2.05
+      - 0.97
+      - 1.32
+    - name: active_msg_vocaux
+      type: object
+      samples:
+      - ' yes'
+      - ' no'
+      - .nan
+    - name: nb_msg_vocaux
+      type: int64
+      samples:
+      - 17
+      - 8
+      - 32
+    - name: nb_reclamation
+      type: float64
+      samples:
+      - 4.0
+      - .nan
+      - 8.0
+    - name: churn
+      type: object
+      samples:
+      - .nan
+      - ' True.'
+      - ' False.'
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+### QUERY
+ quelles sont les 3 facteurs du churn ? 
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-09-05 23:37:57 [INFO] Executing Step 3: CodeGenerator
+2025-09-05 23:37:58 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-05 23:37:58 [INFO] Retrying request to /chat/completions in 0.473355 seconds
+2025-09-05 23:37:59 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-05 23:37:59 [INFO] Retrying request to /chat/completions in 0.910928 seconds
+2025-09-05 23:38:00 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 500 Internal Server Error"
+2025-09-05 23:38:00 [ERROR] Pipeline failed on step 3: Error code: 500 - {'error': {'message': 'Internal server error', 'type': 'internal_error', 'param': None, 'code': 'internal_error'}}
+2025-09-05 23:38:49 [INFO] Question: quelles sont les 3 facteurs du churn ? 
+2025-09-05 23:38:49 [INFO] Running PandasAI with openai LLM...
+2025-09-05 23:38:49 [INFO] Prompt ID: 9f9551fa-b6a1-4274-813b-99a4f8c63f5a
+2025-09-05 23:38:49 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-09-05 23:38:49 [INFO] Executing Step 0: ValidatePipelineInput
+2025-09-05 23:38:49 [INFO] Executing Step 1: CacheLookup
+2025-09-05 23:38:49 [INFO] Executing Step 2: PromptGeneration
+2025-09-05 23:38:49 [INFO] Using prompt: dfs[0]:
+  name: null
+  description: null
+  type: pd.DataFrame
+  rows: 5000
+  columns: 18
+  schema:
+    fields:
+    - name: id_client
+      type: object
+      samples:
+      - ' 347-1870'
+      - ' 351-7369'
+      - ' 373-8655'
+    - name: nb_jours_abonne
+      type: float64
+      samples:
+      - 19.0
+      - 22.0
+      - .nan
+    - name: "dur\xE9e_appel_jour(minutes)"
+      type: float64
+      samples:
+      - 169.9
+      - 205.3
+      - 146.3
+    - name: nb_appel_jour
+      type: float64
+      samples:
+      - 96.0
+      - .nan
+      - 160.0
+    - name: cout_appel_jour
+      type: float64
+      samples:
+      - .nan
+      - 48.99
+      - 46.44
+    - name: "dur\xE9e_appel_soir\xE9e(minutes)"
+      type: float64
+      samples:
+      - 205.6
+      - 181.4
+      - 242.9
+    - name: "nb_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 140.0
+      - .nan
+      - 61.0
+    - name: "cout_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 21.7
+      - 23.15
+      - 17.3
+    - name: "dur\xE9e_appel_nuit(minutes)"
+      type: float64
+      samples:
+      - 273.1
+      - 105.2
+      - 238.7
+    - name: nb_appel_nuit
+      type: float64
+      samples:
+      - 115.0
+      - 67.0
+      - .nan
+    - name: cout_appel_nuit
+      type: float64
+      samples:
+      - 13.75
+      - 11.53
+      - 6.86
+    - name: "dur\xE9e_appel_inter(minutes)"
+      type: float64
+      samples:
+      - 10.1
+      - 8.0
+      - 12.0
+    - name: nb_appel_inter
+      type: float64
+      samples:
+      - .nan
+      - 18.0
+      - 8.0
+    - name: cout_appel_inter
+      type: float64
+      samples:
+      - 2.05
+      - 0.97
+      - 1.32
+    - name: active_msg_vocaux
+      type: object
+      samples:
+      - ' yes'
+      - ' no'
+      - .nan
+    - name: nb_msg_vocaux
+      type: int64
+      samples:
+      - 17
+      - 8
+      - 32
+    - name: nb_reclamation
+      type: float64
+      samples:
+      - 4.0
+      - .nan
+      - 8.0
+    - name: churn
+      type: object
+      samples:
+      - .nan
+      - ' True.'
+      - ' False.'
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+### QUERY
+ quelles sont les 3 facteurs du churn ? 
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-09-05 23:38:49 [INFO] Executing Step 3: CodeGenerator
+2025-09-05 23:38:50 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-05 23:38:50 [INFO] Retrying request to /chat/completions in 0.435413 seconds
+2025-09-05 23:38:51 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-05 23:38:51 [INFO] Retrying request to /chat/completions in 0.922505 seconds
+2025-09-05 23:38:53 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-05 23:38:53 [ERROR] Pipeline failed on step 3: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-09-05 23:40:51 [INFO] Question: queles sont les 3 facteurs du churn ? 
+2025-09-05 23:40:51 [INFO] Running PandasAI with openai LLM...
+2025-09-05 23:40:51 [INFO] Prompt ID: 18681317-727c-4614-81e6-50f03d16cd26
+2025-09-05 23:40:51 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-09-05 23:40:51 [INFO] Executing Step 0: ValidatePipelineInput
+2025-09-05 23:40:51 [INFO] Executing Step 1: CacheLookup
+2025-09-05 23:40:51 [INFO] Executing Step 2: PromptGeneration
+2025-09-05 23:40:51 [INFO] Using prompt: dfs[0]:
+  name: null
+  description: null
+  type: pd.DataFrame
+  rows: 5000
+  columns: 18
+  schema:
+    fields:
+    - name: id_client
+      type: object
+      samples:
+      - ' 369-9112'
+      - ' 337-1586'
+      - ' 415-8448'
+    - name: nb_jours_abonne
+      type: float64
+      samples:
+      - .nan
+      - 31.0
+      - 122.0
+    - name: "dur\xE9e_appel_jour(minutes)"
+      type: float64
+      samples:
+      - 326.3
+      - 165.3
+      - 317.8
+    - name: nb_appel_jour
+      type: float64
+      samples:
+      - 139.0
+      - .nan
+      - 137.0
+    - name: cout_appel_jour
+      type: float64
+      samples:
+      - 8.23
+      - .nan
+      - 37.66
+    - name: "dur\xE9e_appel_soir\xE9e(minutes)"
+      type: float64
+      samples:
+      - 207.9
+      - 310.0
+      - 183.1
+    - name: "nb_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 87.0
+      - .nan
+      - 36.0
+    - name: "cout_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 20.09
+      - 19.26
+      - 21.51
+    - name: "dur\xE9e_appel_nuit(minutes)"
+      type: float64
+      samples:
+      - 215.4
+      - 127.7
+      - 261.4
+    - name: nb_appel_nuit
+      type: float64
+      samples:
+      - .nan
+      - 127.0
+      - 86.0
+    - name: cout_appel_nuit
+      type: float64
+      samples:
+      - 13.38
+      - 6.3
+      - 10.22
+    - name: "dur\xE9e_appel_inter(minutes)"
+      type: float64
+      samples:
+      - 13.2
+      - 19.2
+      - 0.4
+    - name: nb_appel_inter
+      type: float64
+      samples:
+      - .nan
+      - 15.0
+      - 8.0
+    - name: cout_appel_inter
+      type: float64
+      samples:
+      - 1.24
+      - 0.89
+      - 3.05
+    - name: active_msg_vocaux
+      type: object
+      samples:
+      - ' no'
+      - ' yes'
+      - .nan
+    - name: nb_msg_vocaux
+      type: int64
+      samples:
+      - 10
+      - 33
+      - 24
+    - name: nb_reclamation
+      type: float64
+      samples:
+      - .nan
+      - 4.0
+      - 0.0
+    - name: churn
+      type: object
+      samples:
+      - .nan
+      - ' False.'
+      - ' True.'
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+### QUERY
+ queles sont les 3 facteurs du churn ? 
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-09-05 23:40:51 [INFO] Executing Step 3: CodeGenerator
+2025-09-05 23:40:52 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-05 23:40:52 [INFO] Retrying request to /chat/completions in 0.448318 seconds
+2025-09-05 23:40:52 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-05 23:40:52 [INFO] Retrying request to /chat/completions in 0.926025 seconds
+2025-09-05 23:40:53 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-05 23:40:53 [ERROR] Pipeline failed on step 3: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-09-05 23:43:35 [INFO] Question: quels sont les 3 facteurs du churn ? 
+2025-09-05 23:43:35 [INFO] Running PandasAI with openai LLM...
+2025-09-05 23:43:35 [INFO] Prompt ID: b0681b81-6a02-4bc1-b077-987e938dd843
+2025-09-05 23:43:35 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-09-05 23:43:35 [INFO] Executing Step 0: ValidatePipelineInput
+2025-09-05 23:43:35 [INFO] Executing Step 1: CacheLookup
+2025-09-05 23:43:35 [INFO] Executing Step 2: PromptGeneration
+2025-09-05 23:43:35 [INFO] Using prompt: dfs[0]:
+  name: null
+  description: null
+  type: pd.DataFrame
+  rows: 5000
+  columns: 18
+  schema:
+    fields:
+    - name: id_client
+      type: object
+      samples:
+      - ' 411-1810'
+      - ' 358-4036'
+      - ' 358-1235'
+    - name: nb_jours_abonne
+      type: float64
+      samples:
+      - .nan
+      - 148.0
+      - 39.0
+    - name: "dur\xE9e_appel_jour(minutes)"
+      type: float64
+      samples:
+      - 256.6
+      - 103.5
+      - 180.1
+    - name: nb_appel_jour
+      type: float64
+      samples:
+      - 39.0
+      - 46.0
+      - .nan
+    - name: cout_appel_jour
+      type: float64
+      samples:
+      - 26.71
+      - 41.96
+      - .nan
+    - name: "dur\xE9e_appel_soir\xE9e(minutes)"
+      type: float64
+      samples:
+      - 243.9
+      - 69.2
+      - 151.7
+    - name: "nb_appel_soir\xE9e"
+      type: float64
+      samples:
+      - .nan
+      - 97.0
+      - 54.0
+    - name: "cout_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 12.48
+      - 16.23
+      - 8.59
+    - name: "dur\xE9e_appel_nuit(minutes)"
+      type: float64
+      samples:
+      - 137.9
+      - 280.3
+      - 267.1
+    - name: nb_appel_nuit
+      type: float64
+      samples:
+      - 83.0
+      - 76.0
+      - .nan
+    - name: cout_appel_nuit
+      type: float64
+      samples:
+      - 13.69
+      - 9.16
+      - 12.04
+    - name: "dur\xE9e_appel_inter(minutes)"
+      type: float64
+      samples:
+      - 1.1
+      - 12.8
+      - 9.8
+    - name: nb_appel_inter
+      type: float64
+      samples:
+      - 8.0
+      - 11.0
+      - .nan
+    - name: cout_appel_inter
+      type: float64
+      samples:
+      - 3.02
+      - 5.0
+      - 1.19
+    - name: active_msg_vocaux
+      type: object
+      samples:
+      - ' yes'
+      - ' no'
+      - .nan
+    - name: nb_msg_vocaux
+      type: int64
+      samples:
+      - 17
+      - 42
+      - 45
+    - name: nb_reclamation
+      type: float64
+      samples:
+      - .nan
+      - 7.0
+      - 4.0
+    - name: churn
+      type: object
+      samples:
+      - .nan
+      - ' True.'
+      - ' False.'
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+### QUERY
+ quels sont les 3 facteurs du churn ? 
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-09-05 23:43:35 [INFO] Executing Step 3: CodeGenerator
+2025-09-05 23:43:36 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-05 23:43:36 [INFO] Retrying request to /chat/completions in 0.408337 seconds
+2025-09-05 23:43:37 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-05 23:43:37 [INFO] Retrying request to /chat/completions in 0.854703 seconds
+2025-09-05 23:43:38 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-05 23:43:38 [ERROR] Pipeline failed on step 3: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-09-05 23:44:21 [INFO] Question: queles sont les 3 facteurs du churn ?
+2025-09-05 23:44:21 [INFO] Running PandasAI with openai LLM...
+2025-09-05 23:44:21 [INFO] Prompt ID: 6a67c7c3-08c2-49ad-9052-8baf195fd4b8
+2025-09-05 23:44:21 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-09-05 23:44:21 [INFO] Executing Step 0: ValidatePipelineInput
+2025-09-05 23:44:21 [INFO] Executing Step 1: CacheLookup
+2025-09-05 23:44:21 [INFO] Executing Step 2: PromptGeneration
+2025-09-05 23:44:21 [INFO] Using prompt: dfs[0]:
+  name: null
+  description: null
+  type: pd.DataFrame
+  rows: 5000
+  columns: 18
+  schema:
+    fields:
+    - name: id_client
+      type: object
+      samples:
+      - ' 378-3879'
+      - ' 400-1367'
+      - ' 420-9325'
+    - name: nb_jours_abonne
+      type: float64
+      samples:
+      - .nan
+      - 40.0
+      - 136.0
+    - name: "dur\xE9e_appel_jour(minutes)"
+      type: float64
+      samples:
+      - 138.3
+      - 123.2
+      - 119.1
+    - name: nb_appel_jour
+      type: float64
+      samples:
+      - 165.0
+      - 124.0
+      - .nan
+    - name: cout_appel_jour
+      type: float64
+      samples:
+      - 49.37
+      - .nan
+      - 23.87
+    - name: "dur\xE9e_appel_soir\xE9e(minutes)"
+      type: float64
+      samples:
+      - 154.2
+      - 93.7
+      - 221.2
+    - name: "nb_appel_soir\xE9e"
+      type: float64
+      samples:
+      - .nan
+      - 86.0
+      - 44.0
+    - name: "cout_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 26.51
+      - 25.13
+      - 3.59
+    - name: "dur\xE9e_appel_nuit(minutes)"
+      type: float64
+      samples:
+      - 190.7
+      - 184.2
+      - 137.8
+    - name: nb_appel_nuit
+      type: float64
+      samples:
+      - 102.0
+      - 89.0
+      - .nan
+    - name: cout_appel_nuit
+      type: float64
+      samples:
+      - 7.99
+      - 8.88
+      - 14.09
+    - name: "dur\xE9e_appel_inter(minutes)"
+      type: float64
+      samples:
+      - 5.0
+      - 14.5
+      - 6.8
+    - name: nb_appel_inter
+      type: float64
+      samples:
+      - .nan
+      - 15.0
+      - 17.0
+    - name: cout_appel_inter
+      type: float64
+      samples:
+      - 2.92
+      - 4.27
+      - 4.02
+    - name: active_msg_vocaux
+      type: object
+      samples:
+      - .nan
+      - ' yes'
+      - ' no'
+    - name: nb_msg_vocaux
+      type: int64
+      samples:
+      - 24
+      - 9
+      - 34
+    - name: nb_reclamation
+      type: float64
+      samples:
+      - 4.0
+      - 9.0
+      - .nan
+    - name: churn
+      type: object
+      samples:
+      - ' True.'
+      - .nan
+      - ' False.'
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+### QUERY
+ queles sont les 3 facteurs du churn ?
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-09-05 23:44:21 [INFO] Executing Step 3: CodeGenerator
+2025-09-05 23:44:22 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-05 23:44:22 [INFO] Retrying request to /chat/completions in 0.468986 seconds
+2025-09-05 23:44:23 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-05 23:44:23 [INFO] Retrying request to /chat/completions in 0.899657 seconds
+2025-09-05 23:44:24 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-05 23:44:24 [ERROR] Pipeline failed on step 3: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-09-05 23:58:08 [INFO] Question: “Montre-moi la répartition du churn par âge
+2025-09-05 23:58:08 [INFO] Running PandasAI with openai LLM...
+2025-09-05 23:58:08 [INFO] Prompt ID: 74c31f9d-2388-4cd1-b9e4-c47cd3f55dcf
+2025-09-05 23:58:08 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-09-05 23:58:08 [INFO] Executing Step 0: ValidatePipelineInput
+2025-09-05 23:58:08 [INFO] Executing Step 1: CacheLookup
+2025-09-05 23:58:08 [INFO] Executing Step 2: PromptGeneration
+2025-09-05 23:58:08 [INFO] Using prompt: dfs[0]:
+  name: null
+  description: null
+  type: pd.DataFrame
+  rows: 5000
+  columns: 18
+  schema:
+    fields:
+    - name: id_client
+      type: object
+      samples:
+      - ' 379-6970'
+      - ' 329-9685'
+      - ' 408-4628'
+    - name: nb_jours_abonne
+      type: float64
+      samples:
+      - 163.0
+      - .nan
+      - 132.0
+    - name: "dur\xE9e_appel_jour(minutes)"
+      type: float64
+      samples:
+      - 194.2
+      - 155.4
+      - 267.1
+    - name: nb_appel_jour
+      type: float64
+      samples:
+      - 126.0
+      - 129.0
+      - .nan
+    - name: cout_appel_jour
+      type: float64
+      samples:
+      - .nan
+      - 14.81
+      - 40.14
+    - name: "dur\xE9e_appel_soir\xE9e(minutes)"
+      type: float64
+      samples:
+      - 167.5
+      - 104.6
+      - 178.9
+    - name: "nb_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 58.0
+      - .nan
+      - 66.0
+    - name: "cout_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 17.6
+      - 5.61
+      - 22.41
+    - name: "dur\xE9e_appel_nuit(minutes)"
+      type: float64
+      samples:
+      - 264.5
+      - 279.8
+      - 265.1
+    - name: nb_appel_nuit
+      type: float64
+      samples:
+      - 48.0
+      - 77.0
+      - .nan
+    - name: cout_appel_nuit
+      type: float64
+      samples:
+      - 9.06
+      - 8.73
+      - 7.91
+    - name: "dur\xE9e_appel_inter(minutes)"
+      type: float64
+      samples:
+      - 14.5
+      - 8.7
+      - 11.2
+    - name: nb_appel_inter
+      type: float64
+      samples:
+      - .nan
+      - 14.0
+      - 8.0
+    - name: cout_appel_inter
+      type: float64
+      samples:
+      - 4.67
+      - 0.54
+      - 4.32
+    - name: active_msg_vocaux
+      type: object
+      samples:
+      - ' yes'
+      - ' no'
+      - .nan
+    - name: nb_msg_vocaux
+      type: int64
+      samples:
+      - 45
+      - 14
+      - 51
+    - name: nb_reclamation
+      type: float64
+      samples:
+      - .nan
+      - 1.0
+      - 7.0
+    - name: churn
+      type: object
+      samples:
+      - ' False.'
+      - ' True.'
+      - .nan
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+### QUERY
+ “Montre-moi la répartition du churn par âge
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-09-05 23:58:08 [INFO] Executing Step 3: CodeGenerator
+2025-09-05 23:58:08 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-05 23:58:08 [INFO] Retrying request to /chat/completions in 0.383148 seconds
+2025-09-05 23:58:09 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-05 23:58:09 [INFO] Retrying request to /chat/completions in 0.793594 seconds
+2025-09-05 23:58:11 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-05 23:58:11 [ERROR] Pipeline failed on step 3: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-09-07 12:49:35 [INFO] Question: Quels sont les 3 principaux facteurs de churn ?
+2025-09-07 12:49:35 [INFO] Running PandasAI with openai LLM...
+2025-09-07 12:49:35 [INFO] Prompt ID: d82a2c59-1782-4f6d-a5b8-ad5379a27925
+2025-09-07 12:49:35 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-09-07 12:49:35 [INFO] Executing Step 0: ValidatePipelineInput
+2025-09-07 12:49:35 [INFO] Executing Step 1: CacheLookup
+2025-09-07 12:49:35 [INFO] Executing Step 2: PromptGeneration
+2025-09-07 12:49:36 [INFO] Using prompt: dfs[0]:
+  name: null
+  description: null
+  type: pd.DataFrame
+  rows: 5000
+  columns: 18
+  schema:
+    fields:
+    - name: id_client
+      type: object
+      samples:
+      - ' 409-8346'
+      - ' 408-8873'
+      - ' 404-3211'
+    - name: nb_jours_abonne
+      type: float64
+      samples:
+      - 16.0
+      - .nan
+      - 217.0
+    - name: "dur\xE9e_appel_jour(minutes)"
+      type: float64
+      samples:
+      - 228.2
+      - 213.7
+      - 129.9
+    - name: nb_appel_jour
+      type: float64
+      samples:
+      - 131.0
+      - .nan
+      - 53.0
+    - name: cout_appel_jour
+      type: float64
+      samples:
+      - .nan
+      - 23.27
+      - 10.01
+    - name: "dur\xE9e_appel_soir\xE9e(minutes)"
+      type: float64
+      samples:
+      - 280.6
+      - 211.6
+      - 128.3
+    - name: "nb_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 152.0
+      - 53.0
+      - .nan
+    - name: "cout_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 20.03
+      - 15.26
+      - 23.76
+    - name: "dur\xE9e_appel_nuit(minutes)"
+      type: float64
+      samples:
+      - 183.5
+      - 109.3
+      - 125.1
+    - name: nb_appel_nuit
+      type: float64
+      samples:
+      - 145.0
+      - .nan
+      - 113.0
+    - name: cout_appel_nuit
+      type: float64
+      samples:
+      - 8.17
+      - 10.0
+      - 12.15
+    - name: "dur\xE9e_appel_inter(minutes)"
+      type: float64
+      samples:
+      - 7.7
+      - 20.0
+      - 3.5
+    - name: nb_appel_inter
+      type: float64
+      samples:
+      - .nan
+      - 0.0
+      - 13.0
+    - name: cout_appel_inter
+      type: float64
+      samples:
+      - 0.3
+      - 1.46
+      - 2.11
+    - name: active_msg_vocaux
+      type: object
+      samples:
+      - .nan
+      - ' yes'
+      - ' no'
+    - name: nb_msg_vocaux
+      type: int64
+      samples:
+      - 37
+      - 16
+      - 49
+    - name: nb_reclamation
+      type: float64
+      samples:
+      - .nan
+      - 0.0
+      - 7.0
+    - name: churn
+      type: object
+      samples:
+      - ' True.'
+      - .nan
+      - ' False.'
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+### QUERY
+ Quels sont les 3 principaux facteurs de churn ?
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-09-07 12:49:36 [INFO] Executing Step 3: CodeGenerator
+2025-09-07 12:49:37 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-07 12:49:37 [INFO] Retrying request to /chat/completions in 0.400250 seconds
+2025-09-07 12:49:38 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-07 12:49:38 [INFO] Retrying request to /chat/completions in 0.940262 seconds
+2025-09-07 12:49:40 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-07 12:49:40 [ERROR] Pipeline failed on step 3: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-09-07 13:09:17 [INFO] Question: quelles sont les facteurs du churn ?
+2025-09-07 13:09:17 [INFO] Running PandasAI with openai LLM...
+2025-09-07 13:09:17 [INFO] Prompt ID: 3fb5c594-bc66-42be-884e-661fdbec2df5
+2025-09-07 13:09:17 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-09-07 13:09:17 [INFO] Executing Step 0: ValidatePipelineInput
+2025-09-07 13:09:17 [INFO] Executing Step 1: CacheLookup
+2025-09-07 13:09:17 [INFO] Executing Step 2: PromptGeneration
+2025-09-07 13:09:17 [INFO] Using prompt: dfs[0]:
+  name: null
+  description: null
+  type: pd.DataFrame
+  rows: 5000
+  columns: 18
+  schema:
+    fields:
+    - name: id_client
+      type: object
+      samples:
+      - ' 414-7988'
+      - ' 415-1141'
+      - ' 360-7839'
+    - name: nb_jours_abonne
+      type: float64
+      samples:
+      - 118.0
+      - .nan
+      - 216.0
+    - name: "dur\xE9e_appel_jour(minutes)"
+      type: float64
+      samples:
+      - 60.4
+      - 289.5
+      - 126.8
+    - name: nb_appel_jour
+      type: float64
+      samples:
+      - 113.0
+      - 131.0
+      - .nan
+    - name: cout_appel_jour
+      type: float64
+      samples:
+      - .nan
+      - 22.68
+      - 27.03
+    - name: "dur\xE9e_appel_soir\xE9e(minutes)"
+      type: float64
+      samples:
+      - 328.7
+      - 185.9
+      - 255.9
+    - name: "nb_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 65.0
+      - 105.0
+      - .nan
+    - name: "cout_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 15.16
+      - 23.04
+      - 25.63
+    - name: "dur\xE9e_appel_nuit(minutes)"
+      type: float64
+      samples:
+      - 175.2
+      - 288.0
+      - 234.1
+    - name: nb_appel_nuit
+      type: float64
+      samples:
+      - 92.0
+      - .nan
+      - 100.0
+    - name: cout_appel_nuit
+      type: float64
+      samples:
+      - 8.82
+      - 13.12
+      - 7.69
+    - name: "dur\xE9e_appel_inter(minutes)"
+      type: float64
+      samples:
+      - 11.8
+      - 2.1
+      - 19.3
+    - name: nb_appel_inter
+      type: float64
+      samples:
+      - 18.0
+      - .nan
+      - 12.0
+    - name: cout_appel_inter
+      type: float64
+      samples:
+      - 1.4
+      - 3.13
+      - 2.65
+    - name: active_msg_vocaux
+      type: object
+      samples:
+      - ' yes'
+      - .nan
+      - ' no'
+    - name: nb_msg_vocaux
+      type: int64
+      samples:
+      - 16
+      - 9
+      - 43
+    - name: nb_reclamation
+      type: float64
+      samples:
+      - 5.0
+      - 2.0
+      - .nan
+    - name: churn
+      type: object
+      samples:
+      - ' True.'
+      - ' False.'
+      - .nan
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+### QUERY
+ quelles sont les facteurs du churn ?
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-09-07 13:09:17 [INFO] Executing Step 3: CodeGenerator
+2025-09-07 13:09:18 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-07 13:09:18 [INFO] Retrying request to /chat/completions in 0.434874 seconds
+2025-09-07 13:09:19 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-07 13:09:19 [INFO] Retrying request to /chat/completions in 0.874934 seconds
+2025-09-07 13:09:20 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-07 13:09:20 [ERROR] Pipeline failed on step 3: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-09-10 18:12:29 [INFO] Question: nombre de churn ?
+2025-09-10 18:12:29 [INFO] Running PandasAI with openai LLM...
+2025-09-10 18:12:29 [INFO] Prompt ID: 6f237f48-efa2-4eef-aaeb-e7bde446ea49
+2025-09-10 18:12:29 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-09-10 18:12:29 [INFO] Executing Step 0: ValidatePipelineInput
+2025-09-10 18:12:29 [INFO] Executing Step 1: CacheLookup
+2025-09-10 18:12:29 [INFO] Executing Step 2: PromptGeneration
+2025-09-10 18:12:29 [INFO] Using prompt: dfs[0]:
+  name: null
+  description: null
+  type: pd.DataFrame
+  rows: 5000
+  columns: 18
+  schema:
+    fields:
+    - name: id_client
+      type: object
+      samples:
+      - ' 363-6957'
+      - ' 386-6362'
+      - ' 364-2177'
+    - name: nb_jours_abonne
+      type: float64
+      samples:
+      - .nan
+      - 187.0
+      - 60.0
+    - name: "dur\xE9e_appel_jour(minutes)"
+      type: float64
+      samples:
+      - 81.9
+      - 221.5
+      - 116.8
+    - name: nb_appel_jour
+      type: float64
+      samples:
+      - 124.0
+      - 93.0
+      - .nan
+    - name: cout_appel_jour
+      type: float64
+      samples:
+      - 41.17
+      - 19.57
+      - .nan
+    - name: "dur\xE9e_appel_soir\xE9e(minutes)"
+      type: float64
+      samples:
+      - 250.4
+      - 156.4
+      - 170.4
+    - name: "nb_appel_soir\xE9e"
+      type: float64
+      samples:
+      - .nan
+      - 46.0
+      - 66.0
+    - name: "cout_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 18.3
+      - 21.16
+      - 19.91
+    - name: "dur\xE9e_appel_nuit(minutes)"
+      type: float64
+      samples:
+      - 297.4
+      - 110.3
+      - 88.2
+    - name: nb_appel_nuit
+      type: float64
+      samples:
+      - .nan
+      - 86.0
+      - 85.0
+    - name: cout_appel_nuit
+      type: float64
+      samples:
+      - 14.97
+      - 8.39
+      - 9.21
+    - name: "dur\xE9e_appel_inter(minutes)"
+      type: float64
+      samples:
+      - 15.2
+      - 17.5
+      - 20.0
+    - name: nb_appel_inter
+      type: float64
+      samples:
+      - 18.0
+      - 14.0
+      - .nan
+    - name: cout_appel_inter
+      type: float64
+      samples:
+      - 2.21
+      - 4.46
+      - 4.62
+    - name: active_msg_vocaux
+      type: object
+      samples:
+      - ' no'
+      - ' yes'
+      - .nan
+    - name: nb_msg_vocaux
+      type: int64
+      samples:
+      - 30
+      - 49
+      - 40
+    - name: nb_reclamation
+      type: float64
+      samples:
+      - 6.0
+      - .nan
+      - 1.0
+    - name: churn
+      type: object
+      samples:
+      - ' False.'
+      - ' True.'
+      - .nan
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+### QUERY
+ nombre de churn ?
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-09-10 18:12:29 [INFO] Executing Step 3: CodeGenerator
+2025-09-10 18:12:32 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-10 18:12:32 [INFO] Retrying request to /chat/completions in 0.458360 seconds
+2025-09-10 18:12:33 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-10 18:12:33 [INFO] Retrying request to /chat/completions in 0.886244 seconds
+2025-09-10 18:12:34 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-10 18:12:34 [ERROR] Pipeline failed on step 3: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-09-11 10:35:23 [INFO] Question: quelles sont les facteurs du churn ?
+2025-09-11 10:35:23 [INFO] Running PandasAI with openai LLM...
+2025-09-11 10:35:23 [INFO] Prompt ID: 84e03ae8-94a2-4d70-9b28-e568ae1a2b7c
+2025-09-11 10:35:23 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-09-11 10:35:23 [INFO] Executing Step 0: ValidatePipelineInput
+2025-09-11 10:35:23 [INFO] Executing Step 1: CacheLookup
+2025-09-11 10:35:23 [INFO] Executing Step 2: PromptGeneration
+2025-09-11 10:35:23 [INFO] Using prompt: dfs[0]:
+  name: null
+  description: null
+  type: pd.DataFrame
+  rows: 5000
+  columns: 18
+  schema:
+    fields:
+    - name: id_client
+      type: object
+      samples:
+      - ' 364-1995'
+      - ' 413-4040'
+      - ' 373-8390'
+    - name: nb_jours_abonne
+      type: float64
+      samples:
+      - 175.0
+      - 222.0
+      - .nan
+    - name: "dur\xE9e_appel_jour(minutes)"
+      type: float64
+      samples:
+      - 256.7
+      - 212.7
+      - 164.5
+    - name: nb_appel_jour
+      type: float64
+      samples:
+      - 77.0
+      - .nan
+      - 123.0
+    - name: cout_appel_jour
+      type: float64
+      samples:
+      - 34.05
+      - .nan
+      - 42.91
+    - name: "dur\xE9e_appel_soir\xE9e(minutes)"
+      type: float64
+      samples:
+      - 217.5
+      - 205.8
+      - 185.1
+    - name: "nb_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 65.0
+      - 43.0
+      - .nan
+    - name: "cout_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 17.93
+      - 14.57
+      - 13.91
+    - name: "dur\xE9e_appel_nuit(minutes)"
+      type: float64
+      samples:
+      - 256.3
+      - 126.2
+      - 276.9
+    - name: nb_appel_nuit
+      type: float64
+      samples:
+      - 150.0
+      - 78.0
+      - .nan
+    - name: cout_appel_nuit
+      type: float64
+      samples:
+      - 10.35
+      - 9.21
+      - 9.4
+    - name: "dur\xE9e_appel_inter(minutes)"
+      type: float64
+      samples:
+      - 5.5
+      - 7.8
+      - 10.7
+    - name: nb_appel_inter
+      type: float64
+      samples:
+      - 11.0
+      - .nan
+      - 7.0
+    - name: cout_appel_inter
+      type: float64
+      samples:
+      - 0.0
+      - 0.92
+      - 3.78
+    - name: active_msg_vocaux
+      type: object
+      samples:
+      - .nan
+      - ' no'
+      - ' yes'
+    - name: nb_msg_vocaux
+      type: int64
+      samples:
+      - 23
+      - 4
+      - 36
+    - name: nb_reclamation
+      type: float64
+      samples:
+      - 4.0
+      - 1.0
+      - .nan
+    - name: churn
+      type: object
+      samples:
+      - ' True.'
+      - ' False.'
+      - .nan
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+### QUERY
+ quelles sont les facteurs du churn ?
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-09-11 10:35:23 [INFO] Executing Step 3: CodeGenerator
+2025-09-11 10:35:24 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-11 10:35:24 [INFO] Retrying request to /chat/completions in 0.406154 seconds
+2025-09-11 10:35:25 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-11 10:35:25 [INFO] Retrying request to /chat/completions in 0.837348 seconds
+2025-09-11 10:35:26 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-11 10:35:26 [ERROR] Pipeline failed on step 3: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-09-11 10:35:29 [INFO] Question: stop 
+2025-09-11 10:35:29 [INFO] Running PandasAI with openai LLM...
+2025-09-11 10:35:29 [INFO] Prompt ID: 3de90b1d-e84e-4aa8-9e00-806d6189c2ea
+2025-09-11 10:35:29 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-09-11 10:35:29 [INFO] Executing Step 0: ValidatePipelineInput
+2025-09-11 10:35:29 [INFO] Executing Step 1: CacheLookup
+2025-09-11 10:35:29 [INFO] Executing Step 2: PromptGeneration
+2025-09-11 10:35:29 [INFO] Using prompt: dfs[0]:
+  name: null
+  description: null
+  type: pd.DataFrame
+  rows: 5000
+  columns: 18
+  schema:
+    fields:
+    - name: id_client
+      type: object
+      samples:
+      - ' 364-1995'
+      - ' 413-4040'
+      - ' 373-8390'
+    - name: nb_jours_abonne
+      type: float64
+      samples:
+      - 175.0
+      - 222.0
+      - .nan
+    - name: "dur\xE9e_appel_jour(minutes)"
+      type: float64
+      samples:
+      - 256.7
+      - 212.7
+      - 164.5
+    - name: nb_appel_jour
+      type: float64
+      samples:
+      - 77.0
+      - .nan
+      - 123.0
+    - name: cout_appel_jour
+      type: float64
+      samples:
+      - 34.05
+      - .nan
+      - 42.91
+    - name: "dur\xE9e_appel_soir\xE9e(minutes)"
+      type: float64
+      samples:
+      - 217.5
+      - 205.8
+      - 185.1
+    - name: "nb_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 65.0
+      - 43.0
+      - .nan
+    - name: "cout_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 17.93
+      - 14.57
+      - 13.91
+    - name: "dur\xE9e_appel_nuit(minutes)"
+      type: float64
+      samples:
+      - 256.3
+      - 126.2
+      - 276.9
+    - name: nb_appel_nuit
+      type: float64
+      samples:
+      - 150.0
+      - 78.0
+      - .nan
+    - name: cout_appel_nuit
+      type: float64
+      samples:
+      - 10.35
+      - 9.21
+      - 9.4
+    - name: "dur\xE9e_appel_inter(minutes)"
+      type: float64
+      samples:
+      - 5.5
+      - 7.8
+      - 10.7
+    - name: nb_appel_inter
+      type: float64
+      samples:
+      - 11.0
+      - .nan
+      - 7.0
+    - name: cout_appel_inter
+      type: float64
+      samples:
+      - 0.0
+      - 0.92
+      - 3.78
+    - name: active_msg_vocaux
+      type: object
+      samples:
+      - .nan
+      - ' no'
+      - ' yes'
+    - name: nb_msg_vocaux
+      type: int64
+      samples:
+      - 23
+      - 4
+      - 36
+    - name: nb_reclamation
+      type: float64
+      samples:
+      - 4.0
+      - 1.0
+      - .nan
+    - name: churn
+      type: object
+      samples:
+      - ' True.'
+      - ' False.'
+      - .nan
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+### QUERY
+ stop 
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-09-11 10:35:29 [INFO] Executing Step 3: CodeGenerator
+2025-09-11 10:35:30 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-11 10:35:30 [INFO] Retrying request to /chat/completions in 0.444228 seconds
+2025-09-11 10:35:30 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-11 10:35:30 [INFO] Retrying request to /chat/completions in 0.975673 seconds
+2025-09-11 10:35:31 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-11 10:35:31 [ERROR] Pipeline failed on step 3: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-09-11 10:35:37 [INFO] Question: stop 
+2025-09-11 10:35:37 [INFO] Running PandasAI with openai LLM...
+2025-09-11 10:35:37 [INFO] Prompt ID: c6730ed5-f0db-4cca-a309-78c2d997edc9
+2025-09-11 10:35:37 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-09-11 10:35:37 [INFO] Executing Step 0: ValidatePipelineInput
+2025-09-11 10:35:37 [INFO] Executing Step 1: CacheLookup
+2025-09-11 10:35:37 [INFO] Executing Step 2: PromptGeneration
+2025-09-11 10:35:37 [INFO] Using prompt: dfs[0]:
+  name: null
+  description: null
+  type: pd.DataFrame
+  rows: 5000
+  columns: 18
+  schema:
+    fields:
+    - name: id_client
+      type: object
+      samples:
+      - ' 364-1995'
+      - ' 413-4040'
+      - ' 373-8390'
+    - name: nb_jours_abonne
+      type: float64
+      samples:
+      - 175.0
+      - 222.0
+      - .nan
+    - name: "dur\xE9e_appel_jour(minutes)"
+      type: float64
+      samples:
+      - 256.7
+      - 212.7
+      - 164.5
+    - name: nb_appel_jour
+      type: float64
+      samples:
+      - 77.0
+      - .nan
+      - 123.0
+    - name: cout_appel_jour
+      type: float64
+      samples:
+      - 34.05
+      - .nan
+      - 42.91
+    - name: "dur\xE9e_appel_soir\xE9e(minutes)"
+      type: float64
+      samples:
+      - 217.5
+      - 205.8
+      - 185.1
+    - name: "nb_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 65.0
+      - 43.0
+      - .nan
+    - name: "cout_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 17.93
+      - 14.57
+      - 13.91
+    - name: "dur\xE9e_appel_nuit(minutes)"
+      type: float64
+      samples:
+      - 256.3
+      - 126.2
+      - 276.9
+    - name: nb_appel_nuit
+      type: float64
+      samples:
+      - 150.0
+      - 78.0
+      - .nan
+    - name: cout_appel_nuit
+      type: float64
+      samples:
+      - 10.35
+      - 9.21
+      - 9.4
+    - name: "dur\xE9e_appel_inter(minutes)"
+      type: float64
+      samples:
+      - 5.5
+      - 7.8
+      - 10.7
+    - name: nb_appel_inter
+      type: float64
+      samples:
+      - 11.0
+      - .nan
+      - 7.0
+    - name: cout_appel_inter
+      type: float64
+      samples:
+      - 0.0
+      - 0.92
+      - 3.78
+    - name: active_msg_vocaux
+      type: object
+      samples:
+      - .nan
+      - ' no'
+      - ' yes'
+    - name: nb_msg_vocaux
+      type: int64
+      samples:
+      - 23
+      - 4
+      - 36
+    - name: nb_reclamation
+      type: float64
+      samples:
+      - 4.0
+      - 1.0
+      - .nan
+    - name: churn
+      type: object
+      samples:
+      - ' True.'
+      - ' False.'
+      - .nan
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+### QUERY
+ stop 
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-09-11 10:35:37 [INFO] Executing Step 3: CodeGenerator
+2025-09-11 10:35:38 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-11 10:35:38 [INFO] Retrying request to /chat/completions in 0.427053 seconds
+2025-09-11 10:35:39 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-11 10:35:39 [INFO] Retrying request to /chat/completions in 0.960114 seconds
+2025-09-11 10:35:40 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-11 10:35:40 [ERROR] Pipeline failed on step 3: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-09-11 10:35:59 [INFO] Question: stop 
+2025-09-11 10:35:59 [INFO] Running PandasAI with openai LLM...
+2025-09-11 10:35:59 [INFO] Prompt ID: e102e481-20bd-453a-b1c5-93c19bbb0976
+2025-09-11 10:35:59 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-09-11 10:35:59 [INFO] Executing Step 0: ValidatePipelineInput
+2025-09-11 10:35:59 [INFO] Executing Step 1: CacheLookup
+2025-09-11 10:35:59 [INFO] Executing Step 2: PromptGeneration
+2025-09-11 10:35:59 [INFO] Using prompt: dfs[0]:
+  name: null
+  description: null
+  type: pd.DataFrame
+  rows: 5000
+  columns: 18
+  schema:
+    fields:
+    - name: id_client
+      type: object
+      samples:
+      - ' 364-1995'
+      - ' 413-4040'
+      - ' 373-8390'
+    - name: nb_jours_abonne
+      type: float64
+      samples:
+      - 175.0
+      - 222.0
+      - .nan
+    - name: "dur\xE9e_appel_jour(minutes)"
+      type: float64
+      samples:
+      - 256.7
+      - 212.7
+      - 164.5
+    - name: nb_appel_jour
+      type: float64
+      samples:
+      - 77.0
+      - .nan
+      - 123.0
+    - name: cout_appel_jour
+      type: float64
+      samples:
+      - 34.05
+      - .nan
+      - 42.91
+    - name: "dur\xE9e_appel_soir\xE9e(minutes)"
+      type: float64
+      samples:
+      - 217.5
+      - 205.8
+      - 185.1
+    - name: "nb_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 65.0
+      - 43.0
+      - .nan
+    - name: "cout_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 17.93
+      - 14.57
+      - 13.91
+    - name: "dur\xE9e_appel_nuit(minutes)"
+      type: float64
+      samples:
+      - 256.3
+      - 126.2
+      - 276.9
+    - name: nb_appel_nuit
+      type: float64
+      samples:
+      - 150.0
+      - 78.0
+      - .nan
+    - name: cout_appel_nuit
+      type: float64
+      samples:
+      - 10.35
+      - 9.21
+      - 9.4
+    - name: "dur\xE9e_appel_inter(minutes)"
+      type: float64
+      samples:
+      - 5.5
+      - 7.8
+      - 10.7
+    - name: nb_appel_inter
+      type: float64
+      samples:
+      - 11.0
+      - .nan
+      - 7.0
+    - name: cout_appel_inter
+      type: float64
+      samples:
+      - 0.0
+      - 0.92
+      - 3.78
+    - name: active_msg_vocaux
+      type: object
+      samples:
+      - .nan
+      - ' no'
+      - ' yes'
+    - name: nb_msg_vocaux
+      type: int64
+      samples:
+      - 23
+      - 4
+      - 36
+    - name: nb_reclamation
+      type: float64
+      samples:
+      - 4.0
+      - 1.0
+      - .nan
+    - name: churn
+      type: object
+      samples:
+      - ' True.'
+      - ' False.'
+      - .nan
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+### QUERY
+ stop 
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-09-11 10:35:59 [INFO] Executing Step 3: CodeGenerator
+2025-09-11 10:35:59 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-11 10:35:59 [INFO] Retrying request to /chat/completions in 0.416306 seconds
+2025-09-11 10:36:00 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-11 10:36:00 [INFO] Retrying request to /chat/completions in 0.751975 seconds
+2025-09-11 10:36:01 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-11 10:36:01 [ERROR] Pipeline failed on step 3: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-09-11 10:36:46 [INFO] Question: stop 
+2025-09-11 10:36:46 [INFO] Running PandasAI with openai LLM...
+2025-09-11 10:36:46 [INFO] Prompt ID: 7f42d20e-9c10-4366-8839-cfdb501e6a43
+2025-09-11 10:36:46 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-09-11 10:36:46 [INFO] Executing Step 0: ValidatePipelineInput
+2025-09-11 10:36:46 [INFO] Executing Step 1: CacheLookup
+2025-09-11 10:36:46 [INFO] Executing Step 2: PromptGeneration
+2025-09-11 10:36:46 [INFO] Using prompt: dfs[0]:
+  name: null
+  description: null
+  type: pd.DataFrame
+  rows: 5000
+  columns: 18
+  schema:
+    fields:
+    - name: id_client
+      type: object
+      samples:
+      - ' 364-1995'
+      - ' 413-4040'
+      - ' 373-8390'
+    - name: nb_jours_abonne
+      type: float64
+      samples:
+      - 175.0
+      - 222.0
+      - .nan
+    - name: "dur\xE9e_appel_jour(minutes)"
+      type: float64
+      samples:
+      - 256.7
+      - 212.7
+      - 164.5
+    - name: nb_appel_jour
+      type: float64
+      samples:
+      - 77.0
+      - .nan
+      - 123.0
+    - name: cout_appel_jour
+      type: float64
+      samples:
+      - 34.05
+      - .nan
+      - 42.91
+    - name: "dur\xE9e_appel_soir\xE9e(minutes)"
+      type: float64
+      samples:
+      - 217.5
+      - 205.8
+      - 185.1
+    - name: "nb_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 65.0
+      - 43.0
+      - .nan
+    - name: "cout_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 17.93
+      - 14.57
+      - 13.91
+    - name: "dur\xE9e_appel_nuit(minutes)"
+      type: float64
+      samples:
+      - 256.3
+      - 126.2
+      - 276.9
+    - name: nb_appel_nuit
+      type: float64
+      samples:
+      - 150.0
+      - 78.0
+      - .nan
+    - name: cout_appel_nuit
+      type: float64
+      samples:
+      - 10.35
+      - 9.21
+      - 9.4
+    - name: "dur\xE9e_appel_inter(minutes)"
+      type: float64
+      samples:
+      - 5.5
+      - 7.8
+      - 10.7
+    - name: nb_appel_inter
+      type: float64
+      samples:
+      - 11.0
+      - .nan
+      - 7.0
+    - name: cout_appel_inter
+      type: float64
+      samples:
+      - 0.0
+      - 0.92
+      - 3.78
+    - name: active_msg_vocaux
+      type: object
+      samples:
+      - .nan
+      - ' no'
+      - ' yes'
+    - name: nb_msg_vocaux
+      type: int64
+      samples:
+      - 23
+      - 4
+      - 36
+    - name: nb_reclamation
+      type: float64
+      samples:
+      - 4.0
+      - 1.0
+      - .nan
+    - name: churn
+      type: object
+      samples:
+      - ' True.'
+      - ' False.'
+      - .nan
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+### QUERY
+ stop 
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-09-11 10:36:46 [INFO] Executing Step 3: CodeGenerator
+2025-09-11 10:36:46 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-11 10:36:46 [INFO] Retrying request to /chat/completions in 0.405981 seconds
+2025-09-11 10:36:47 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-11 10:36:47 [INFO] Retrying request to /chat/completions in 0.784174 seconds
+2025-09-11 10:36:48 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-11 10:36:48 [ERROR] Pipeline failed on step 3: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-09-12 06:39:19 [INFO] Question: stop 
+2025-09-12 06:39:19 [INFO] Running PandasAI with openai LLM...
+2025-09-12 06:39:19 [INFO] Prompt ID: 704866fb-1a15-46b0-870e-1a98f47fb626
+2025-09-12 06:39:19 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-09-12 06:39:19 [INFO] Executing Step 0: ValidatePipelineInput
+2025-09-12 06:39:19 [INFO] Executing Step 1: CacheLookup
+2025-09-12 06:39:19 [INFO] Executing Step 2: PromptGeneration
+2025-09-12 06:39:19 [INFO] Using prompt: dfs[0]:
+  name: null
+  description: null
+  type: pd.DataFrame
+  rows: 5000
+  columns: 18
+  schema:
+    fields:
+    - name: id_client
+      type: object
+      samples:
+      - ' 402-7626'
+      - ' 397-9547'
+      - ' 357-3187'
+    - name: nb_jours_abonne
+      type: float64
+      samples:
+      - 36.0
+      - 95.0
+      - .nan
+    - name: "dur\xE9e_appel_jour(minutes)"
+      type: float64
+      samples:
+      - 195.7
+      - 143.3
+      - 176.4
+    - name: nb_appel_jour
+      type: float64
+      samples:
+      - .nan
+      - 40.0
+      - 98.0
+    - name: cout_appel_jour
+      type: float64
+      samples:
+      - 19.33
+      - .nan
+      - 24.77
+    - name: "dur\xE9e_appel_soir\xE9e(minutes)"
+      type: float64
+      samples:
+      - 93.4
+      - 211.3
+      - 115.8
+    - name: "nb_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 164.0
+      - .nan
+      - 159.0
+    - name: "cout_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 29.83
+      - 9.92
+      - 22.44
+    - name: "dur\xE9e_appel_nuit(minutes)"
+      type: float64
+      samples:
+      - 297.7
+      - 259.0
+      - 157.0
+    - name: nb_appel_nuit
+      type: float64
+      samples:
+      - .nan
+      - 166.0
+      - 143.0
+    - name: cout_appel_nuit
+      type: float64
+      samples:
+      - 13.29
+      - 11.78
+      - 12.3
+    - name: "dur\xE9e_appel_inter(minutes)"
+      type: float64
+      samples:
+      - 8.9
+      - 15.5
+      - 9.1
+    - name: nb_appel_inter
+      type: float64
+      samples:
+      - .nan
+      - 4.0
+      - 12.0
+    - name: cout_appel_inter
+      type: float64
+      samples:
+      - 1.38
+      - 3.32
+      - 1.54
+    - name: active_msg_vocaux
+      type: object
+      samples:
+      - .nan
+      - ' yes'
+      - ' no'
+    - name: nb_msg_vocaux
+      type: int64
+      samples:
+      - 4
+      - 11
+      - 24
+    - name: nb_reclamation
+      type: float64
+      samples:
+      - 6.0
+      - 7.0
+      - .nan
+    - name: churn
+      type: object
+      samples:
+      - .nan
+      - ' False.'
+      - ' True.'
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+### QUERY
+ stop 
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-09-12 06:39:19 [INFO] Executing Step 3: CodeGenerator
+2025-09-12 06:39:20 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-12 06:39:20 [INFO] Retrying request to /chat/completions in 0.452236 seconds
+2025-09-12 06:39:21 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-12 06:39:21 [INFO] Retrying request to /chat/completions in 0.946625 seconds
+2025-09-12 06:39:23 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-12 06:39:23 [ERROR] Pipeline failed on step 3: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-09-12 11:28:10 [INFO] Question: quelles sont les facteurs du churn ?
+2025-09-12 11:28:10 [INFO] Running PandasAI with openai LLM...
+2025-09-12 11:28:10 [INFO] Prompt ID: 5b77ff14-e69b-4ece-8ed4-90f22d7c34c5
+2025-09-12 11:28:10 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-09-12 11:28:11 [INFO] Executing Step 0: ValidatePipelineInput
+2025-09-12 11:28:11 [INFO] Executing Step 1: CacheLookup
+2025-09-12 11:28:11 [INFO] Executing Step 2: PromptGeneration
+2025-09-12 11:28:11 [INFO] Using prompt: dfs[0]:
+  name: null
+  description: null
+  type: pd.DataFrame
+  rows: 5000
+  columns: 18
+  schema:
+    fields:
+    - name: id_client
+      type: object
+      samples:
+      - ' 413-3990'
+      - ' 419-8987'
+      - ' 417-2608'
+    - name: nb_jours_abonne
+      type: float64
+      samples:
+      - 30.0
+      - 176.0
+      - .nan
+    - name: "dur\xE9e_appel_jour(minutes)"
+      type: float64
+      samples:
+      - 97.2
+      - 97.8
+      - 283.2
+    - name: nb_appel_jour
+      type: float64
+      samples:
+      - 109.0
+      - .nan
+      - 107.0
+    - name: cout_appel_jour
+      type: float64
+      samples:
+      - 33.13
+      - 42.13
+      - .nan
+    - name: "dur\xE9e_appel_soir\xE9e(minutes)"
+      type: float64
+      samples:
+      - 270.5
+      - 259.8
+      - 225.2
+    - name: "nb_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 156.0
+      - .nan
+      - 140.0
+    - name: "cout_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 15.1
+      - 22.31
+      - 6.55
+    - name: "dur\xE9e_appel_nuit(minutes)"
+      type: float64
+      samples:
+      - 146.2
+      - 226.0
+      - 53.3
+    - name: nb_appel_nuit
+      type: float64
+      samples:
+      - 65.0
+      - 77.0
+      - .nan
+    - name: cout_appel_nuit
+      type: float64
+      samples:
+      - 7.77
+      - 12.07
+      - 9.15
+    - name: "dur\xE9e_appel_inter(minutes)"
+      type: float64
+      samples:
+      - 4.2
+      - 15.9
+      - 7.8
+    - name: nb_appel_inter
+      type: float64
+      samples:
+      - .nan
+      - 8.0
+      - 17.0
+    - name: cout_appel_inter
+      type: float64
+      samples:
+      - 1.62
+      - 4.19
+      - 1.65
+    - name: active_msg_vocaux
+      type: object
+      samples:
+      - ' yes'
+      - ' no'
+      - .nan
+    - name: nb_msg_vocaux
+      type: int64
+      samples:
+      - 44
+      - 36
+      - 43
+    - name: nb_reclamation
+      type: float64
+      samples:
+      - .nan
+      - 0.0
+      - 6.0
+    - name: churn
+      type: object
+      samples:
+      - ' False.'
+      - ' True.'
+      - .nan
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+### QUERY
+ quelles sont les facteurs du churn ?
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-09-12 11:28:11 [INFO] Executing Step 3: CodeGenerator
+2025-09-12 11:28:12 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-12 11:28:12 [INFO] Retrying request to /chat/completions in 0.498999 seconds
+2025-09-12 11:28:13 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-12 11:28:13 [INFO] Retrying request to /chat/completions in 0.965806 seconds
+2025-09-12 11:28:15 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-12 11:28:15 [ERROR] Pipeline failed on step 3: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-09-12 11:28:59 [INFO] Question: Stop 
+2025-09-12 11:28:59 [INFO] Running PandasAI with openai LLM...
+2025-09-12 11:28:59 [INFO] Prompt ID: 3d78ff51-793d-4e35-ab95-0be8f5fd252b
+2025-09-12 11:28:59 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-09-12 11:28:59 [INFO] Executing Step 0: ValidatePipelineInput
+2025-09-12 11:28:59 [INFO] Executing Step 1: CacheLookup
+2025-09-12 11:28:59 [INFO] Executing Step 2: PromptGeneration
+2025-09-12 11:28:59 [INFO] Using prompt: dfs[0]:
+  name: null
+  description: null
+  type: pd.DataFrame
+  rows: 5000
+  columns: 18
+  schema:
+    fields:
+    - name: id_client
+      type: object
+      samples:
+      - ' 413-3990'
+      - ' 419-8987'
+      - ' 417-2608'
+    - name: nb_jours_abonne
+      type: float64
+      samples:
+      - 30.0
+      - 176.0
+      - .nan
+    - name: "dur\xE9e_appel_jour(minutes)"
+      type: float64
+      samples:
+      - 97.2
+      - 97.8
+      - 283.2
+    - name: nb_appel_jour
+      type: float64
+      samples:
+      - 109.0
+      - .nan
+      - 107.0
+    - name: cout_appel_jour
+      type: float64
+      samples:
+      - 33.13
+      - 42.13
+      - .nan
+    - name: "dur\xE9e_appel_soir\xE9e(minutes)"
+      type: float64
+      samples:
+      - 270.5
+      - 259.8
+      - 225.2
+    - name: "nb_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 156.0
+      - .nan
+      - 140.0
+    - name: "cout_appel_soir\xE9e"
+      type: float64
+      samples:
+      - 15.1
+      - 22.31
+      - 6.55
+    - name: "dur\xE9e_appel_nuit(minutes)"
+      type: float64
+      samples:
+      - 146.2
+      - 226.0
+      - 53.3
+    - name: nb_appel_nuit
+      type: float64
+      samples:
+      - 65.0
+      - 77.0
+      - .nan
+    - name: cout_appel_nuit
+      type: float64
+      samples:
+      - 7.77
+      - 12.07
+      - 9.15
+    - name: "dur\xE9e_appel_inter(minutes)"
+      type: float64
+      samples:
+      - 4.2
+      - 15.9
+      - 7.8
+    - name: nb_appel_inter
+      type: float64
+      samples:
+      - .nan
+      - 8.0
+      - 17.0
+    - name: cout_appel_inter
+      type: float64
+      samples:
+      - 1.62
+      - 4.19
+      - 1.65
+    - name: active_msg_vocaux
+      type: object
+      samples:
+      - ' yes'
+      - ' no'
+      - .nan
+    - name: nb_msg_vocaux
+      type: int64
+      samples:
+      - 44
+      - 36
+      - 43
+    - name: nb_reclamation
+      type: float64
+      samples:
+      - .nan
+      - 0.0
+      - 6.0
+    - name: churn
+      type: object
+      samples:
+      - ' False.'
+      - ' True.'
+      - .nan
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+### QUERY
+ Stop 
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-09-12 11:28:59 [INFO] Executing Step 3: CodeGenerator
+2025-09-12 11:29:00 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-12 11:29:00 [INFO] Retrying request to /chat/completions in 0.439140 seconds
+2025-09-12 11:29:00 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-12 11:29:00 [INFO] Retrying request to /chat/completions in 0.944257 seconds
+2025-09-12 11:29:02 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-12 11:29:02 [ERROR] Pipeline failed on step 3: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}

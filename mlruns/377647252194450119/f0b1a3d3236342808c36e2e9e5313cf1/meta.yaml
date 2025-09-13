@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/ASMA/Desktop/projet%20churn/mlruns/377647252194450119/f0b1a3d3236342808c36e2e9e5313cf1/artifacts
+end_time: 1757669573546
+entry_point_name: ''
+experiment_id: '377647252194450119'
+lifecycle_stage: active
+run_id: f0b1a3d3236342808c36e2e9e5313cf1
+run_name: unleashed-gnat-967
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757669567216
+status: 3
+tags: []
+user_id: ASMA

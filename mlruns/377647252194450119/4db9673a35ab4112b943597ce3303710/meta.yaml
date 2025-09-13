@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/ASMA/Desktop/projet%20churn/mlruns/377647252194450119/4db9673a35ab4112b943597ce3303710/artifacts
+end_time: 1757652542663
+entry_point_name: ''
+experiment_id: '377647252194450119'
+lifecycle_stage: active
+run_id: 4db9673a35ab4112b943597ce3303710
+run_name: bald-dolphin-233
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757652535131
+status: 3
+tags: []
+user_id: ASMA

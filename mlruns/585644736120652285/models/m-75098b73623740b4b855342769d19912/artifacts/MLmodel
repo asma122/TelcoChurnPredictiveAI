@@ -1,0 +1,22 @@
+artifact_path: file:///C:/Users/ASMA/Desktop/projet%20churn/mlruns/585644736120652285/models/m-75098b73623740b4b855342769d19912/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.4.2
+mlflow_version: 3.3.2
+model_id: m-75098b73623740b4b855342769d19912
+model_size_bytes: 4032918
+model_uuid: m-75098b73623740b4b855342769d19912
+prompts: null
+run_id: d2fb021a10734f7a908174869e4e57c9
+utc_time_created: '2025-09-11 10:40:00.683983'

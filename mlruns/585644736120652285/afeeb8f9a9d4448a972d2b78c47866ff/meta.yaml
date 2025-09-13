@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/ASMA/Desktop/projet%20churn/mlruns/585644736120652285/afeeb8f9a9d4448a972d2b78c47866ff/artifacts
+end_time: 1757652418538
+entry_point_name: ''
+experiment_id: '585644736120652285'
+lifecycle_stage: active
+run_id: afeeb8f9a9d4448a972d2b78c47866ff
+run_name: rare-colt-937
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757652412363
+status: 3
+tags: []
+user_id: ASMA
